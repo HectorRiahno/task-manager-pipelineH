@@ -6,13 +6,15 @@ name: Pipeline V1 - Calidad y Despliegue
 
 on:
 
-  push:
-    branches:
-      - main
+
 
   pull_request:
     branches:
       - main
+
+  workflow_dispatch:  # Permite ejecutarlo manualmente
+  push:
+    branches: [ "main" ]
 
 
 # ---------------------------------------------------------
